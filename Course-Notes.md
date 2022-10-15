@@ -1,5 +1,5 @@
 ## Key Commits
 
-Comment | Description | Commit Shortcut
+Comment | Description | Branch | Commit Shortcut
 | :--- | :--- | :---:
-Initial Commit  | Listed here to be able to get to the first commit that starts the pagination | [:octocat:](https://github.com/monello/webpack-sandbox-js/commit/2856d98af41ebbd2f4ad01a0410c58e60cfd3193)
+Vey Basic Test Notes  | This commit describes the basic test as generated bu create-react-app | project-1 | [:octocat:](58545b389edc43c163285fe767fdf1432f3a8362)
