@@ -1,3 +1,3 @@
-https://testing-library.com/docs/queries/about/#priority
-
-https://jestjs.io/docs/api
+* [Jest Query Options](https://testing-library.com/docs/queries/about)
+* [Jest Globals](https://jestjs.io/docs/api)
+* [Jest API](https://jestjs.io/docs/api)
