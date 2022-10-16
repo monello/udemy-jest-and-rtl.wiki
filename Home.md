@@ -39,6 +39,24 @@ git push
 ```
 
 # Start the Project
+## create each course project in a new branch
+1. ensure you are on the `main` branch
+```
+get co main
+```
+2. create a new branch for the project
+```
+git co -b new-project-name
+```
+3. Publish the branch on Github
+```
+git push -u origin new-project-name
+```
+
+From now on you can just push normally on the branch
+```
+git push
+```
 
 
 
