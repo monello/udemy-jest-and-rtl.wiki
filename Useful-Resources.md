@@ -4,3 +4,4 @@
 * [Jest API](https://jestjs.io/docs/api)
 * [Untrack a file](https://dev.to/ademola_isr/how-to-gitignore-untrack-files-already-pushed-to-github-repository-1h96): When you committed & pushed a file before adding it to .gitignore
 * [Adding React-Bootstrap](https://react-bootstrap.github.io/getting-started/introduction)
+* [React Testing Library (RTL) - Cheatsheet](https://testing-library.com/docs/react-testing-library/cheatsheet/)
