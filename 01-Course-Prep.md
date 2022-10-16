@@ -1,13 +1,11 @@
 # Setup
 
 ## Go onto github.com and create a repo “new-project-name”
-1. Add a nice description. 
-1. This will automatically be added to your README (if you add it now, before hitting create repo)
+1. Add a nice description. This will automatically be added to your README (if you add it now, before hitting create repo)
 1. If it’s a course code-along, then note the course name, link to the course and the author
 1. Add some tags to the repo, what languages and concepts etc.  
 1. Create a README
-1. Pick a license
-1. I just generally pick the MIT 
+1. Pick a license. I just generally pick the MIT 
 1. Hit the Create button
 
 ## Clone the repo locally
@@ -44,11 +42,11 @@ get co main
 ```
 2. create a new branch for the project
 ```
-git co -b new-project-name
+git co -b new-branch-name
 ```
 3. Publish the branch on Github
 ```
-git push -u origin new-project-name
+git push -u origin new-branch-name
 ```
 
 From now on you can just push normally on the branch
