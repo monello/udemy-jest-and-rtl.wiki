@@ -10,37 +10,37 @@
 
 ## Clone the repo locally
 1. `git clone git@github.com:monello/new-project-name.git`
-1. Set you github username and password in the gitconfig for this project (mine is different that my work details, that is why i set it per each personal project)
+1. Set your github username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
 ```
 git config user.name "monello"
 git config user.email "louw.morne@gmail.com"
 ```
 
-1. Double check the username and email
+1. Double-check the username and email
 ```
 git config --get user.name
 git config --get user.email
 ```
 
-## Install a new react app 
+## Install a new React app 
 This is a Vanilla React app that all projects in the course will branch from
 ```
 npx create-react-app .
 ```
 
-## Push the new react project
+## Push the new React project
 ```
-git ci -am "chore: created starter React project
+git ci -am "chore: created starter react project
 git push
 ```
 
-# Start the Project
-## create each course project in a new branch
+# Start the Course
+## Create each course project in a new branch
 1. ensure you are on the `main` branch
 ```
 get co main
 ```
-2. create a new branch for the project
+2. Create a new branch for the project
 ```
 git co -b new-branch-name
 ```
