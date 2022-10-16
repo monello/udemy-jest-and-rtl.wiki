@@ -1,7 +1,5 @@
 # Setup
 
-See: https://docs.google.com/document/d/1u4xPgPPN5S9lnzJa6PwFbnwRu3k4xdJzehKX73L5q18/edit
-
 ## Go onto github.com and create a repo “new-project-name”
 1. Add a nice description. 
 1. This will automatically be added to your README (if you add it now, before hitting create repo)
