@@ -15,3 +15,4 @@ Testing `hover` and `unhover` | These 2 commits add tests to assert that a pop-o
 install MSW | This commit installs Mosk Service Worker (MSW) | [:octocat:](https://github.com/monello/udemy-jest-and-rtl/commit/83e907b898524629a4506b2016ac3dda1aeeb9ad)
 MSW handler | This commit shows an MWS handler that will intercept requests to the server to fetch Icecream scoops | [:octocat:](https://github.com/monello/udemy-jest-and-rtl/commit/1af7f60c8cef5670f0e36c49443328da8bfc05e2)
 MSW Server | This commit shows how to create and configure the MWS server | [:octocat:](https://github.com/monello/udemy-jest-and-rtl/commit/b2573e897419661c5e1cee0e7b6d929075f2e1c0)
+Configure React for MSW server | This commit shows how to update react to intercept all server calls (during testing) an use the MSW server-handlers instead | [:octocat:](https://mswjs.io/docs/getting-started/integrate/node#using-create-react-app)
