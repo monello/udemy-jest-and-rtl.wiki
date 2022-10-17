@@ -7,4 +7,5 @@
 * [React Testing Library (RTL) - Cheatsheet](https://testing-library.com/docs/react-testing-library/cheatsheet/)
 * [Help on picking the best Type of query to use](https://testing-library.com/docs/dom-testing-library/api-queries)
 * [Summary on picking the best query type](https://testing-library.com/docs/guide-which-query)
+* [MSW - Home](https://mswjs.io/)
 * [MSW - Mocking REST API](https://mswjs.io/docs/getting-started/mocks/rest-api)
