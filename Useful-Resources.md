@@ -6,11 +6,11 @@
   * A summary of the querying [priority](https://testing-library.com/docs/queries/about/#priority): Query as a user would use the app - Prioritise Accessibility, then Semantics and then only Test-IDs. 
   * [Debugging tools](https://testing-library.com/docs/queries/about#debugging)
   * [Manual Queries](https://testing-library.com/docs/queries/about#manual-queries)
+* [React Testing Library (RTL) - Cheatsheet](https://testing-library.com/docs/react-testing-library/cheatsheet/)
 * [Jest Globals](https://jestjs.io/docs/api)
 * [Jest API](https://jestjs.io/docs/api)
 * [Untrack a file](https://dev.to/ademola_isr/how-to-gitignore-untrack-files-already-pushed-to-github-repository-1h96): When you committed & pushed a file before adding it to .gitignore
 * [Adding React-Bootstrap](https://react-bootstrap.github.io/getting-started/introduction)
-* [React Testing Library (RTL) - Cheatsheet](https://testing-library.com/docs/react-testing-library/cheatsheet/)
 * [Help on picking the best Type of query to use](https://testing-library.com/docs/dom-testing-library/api-queries)
 * [MSW - Home](https://mswjs.io/)
 * [MSW - Mocking REST API](https://mswjs.io/docs/getting-started/mocks/rest-api)
