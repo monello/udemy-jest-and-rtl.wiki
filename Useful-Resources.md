@@ -1,6 +1,7 @@
 * [W3C - Element Role Definitions](https://www.w3.org/TR/wai-aria/#role_definitions)
 * [React Testing Library](https://testing-library.com/docs/queries/about)
   * Important info about the `{options: ...}` parameter that you can pass to selectors
+    * [Precision](https://testing-library.com/docs/queries/about#manual-queries) = the `exact` property
   * It also summarizes the Types of queries and [when you should use which](https://testing-library.com/docs/guide-which-query). `get...` vs `find...` vs `query...` and when to include `All` in the queries.
   * A summary of the querying [priority](https://testing-library.com/docs/queries/about/#priority): Query as a user would use the app - Prioritise Accessibility, then Semantics and then only Test-IDs. 
   * [Debugging tools](https://testing-library.com/docs/queries/about#debugging)
