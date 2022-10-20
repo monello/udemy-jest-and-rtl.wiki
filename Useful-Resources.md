@@ -6,6 +6,7 @@
   * A summary of the querying [priority](https://testing-library.com/docs/queries/about/#priority): Query as a user would use the app - Prioritise Accessibility, then Semantics and then only Test-IDs. 
   * [Debugging tools](https://testing-library.com/docs/queries/about#debugging)
   * [Manual Queries](https://testing-library.com/docs/queries/about#manual-queries)
+  * [RTL - Custom Render](https://testing-library.com/docs/react-testing-library/setup#custom-render)
 * [React Testing Library (RTL) - Cheatsheet](https://testing-library.com/docs/react-testing-library/cheatsheet/)
 * [Jest Globals](https://jestjs.io/docs/api)
 * [Jest API](https://jestjs.io/docs/api)
