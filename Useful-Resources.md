@@ -15,3 +15,4 @@
 * [Help on picking the best Type of query to use](https://testing-library.com/docs/dom-testing-library/api-queries)
 * [MSW - Home](https://mswjs.io/)
 * [MSW - Mocking REST API](https://mswjs.io/docs/getting-started/mocks/rest-api)
+* [Multiple solutions to the "no wrapped in ac(..)" warning](https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning)
