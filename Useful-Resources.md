@@ -16,3 +16,4 @@
 * [MSW - Home](https://mswjs.io/)
 * [MSW - Mocking REST API](https://mswjs.io/docs/getting-started/mocks/rest-api)
 * [Multiple solutions to the "no wrapped in ac(..)" warning](https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning)
+* [Common mistakes with React Testing Library](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
