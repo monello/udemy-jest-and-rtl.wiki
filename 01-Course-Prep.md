@@ -19,7 +19,9 @@
     1. Useful Resources
 
 ## Clone the repo locally
-1. `git clone git@github.com:monello/new-project-name.git`
+![image](https://user-images.githubusercontent.com/187608/197317725-dc69c050-b729-4dea-906c-b4018f0b52d8.png)
+
+1. `git clone git@github.com:monello/udemy-jest-and-rtl.git`
 1. Set your github username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
 ```
 git config user.name "monello"
