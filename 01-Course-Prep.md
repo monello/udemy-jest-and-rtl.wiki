@@ -8,6 +8,16 @@
 1. Pick a license. I just generally pick the MIT 
 1. Hit the Create button
 
+## Before you clone
+1. Check that you are happy with your repo description
+1. Check that you are happy with your README file
+1. Start a Wiki for the repo
+    1. This can be done after cloning as it doesn't get cloned with, but while you are in prep-mode just get the basic in place for now
+    1. Home Page
+    1. 01 Course Prep page
+    1. 02 Course Notes
+    1. Useful Resources
+
 ## Clone the repo locally
 1. `git clone git@github.com:monello/new-project-name.git`
 1. Set your github username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
