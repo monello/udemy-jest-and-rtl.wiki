@@ -21,17 +21,34 @@
 ## Clone the repo locally
 ![image](https://user-images.githubusercontent.com/187608/197317725-dc69c050-b729-4dea-906c-b4018f0b52d8.png)
 
-1. `git clone git@github.com:monello/udemy-jest-and-rtl.git`
-1. Set your github username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
+1. Open a Git Bash terminal in the folder where you want to clone the project
+
+![image](https://user-images.githubusercontent.com/187608/197317878-c64cf74e-0158-481f-a50e-d8e6bc5db586.png)
+
+2. Don't create any folders just run: 
+
+```
+git clone git@github.com:monello/udemy-jest-and-rtl.git
+```
+
+3. Set your GitHub username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
+
 ```
 git config user.name "monello"
 git config user.email "louw.morne@gmail.com"
 ```
 
-1. Double-check the username and email
+4. Double-check the username and email
+
 ```
 git config --get user.name
 git config --get user.email
+```
+
+5. Open the project in VS Code
+
+```
+code .
 ```
 
 ## Install a new React app 
