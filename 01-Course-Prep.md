@@ -15,7 +15,7 @@
     1. This can be done after cloning as it doesn't get cloned with, but while you are in prep-mode just get the basic in place for now
     1. Home Page - created automatically when you create the first page, even if you rename that page
     1. 01 Course Prep page
-    1. 02 Course Notes
+    1. 02 Course Notes - copy the intro and table structure from this repo as a start
     1. Useful Resources
 
 ## Clone the repo locally
