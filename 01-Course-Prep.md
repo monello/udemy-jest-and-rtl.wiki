@@ -34,6 +34,7 @@ git clone git@github.com:monello/udemy-jest-and-rtl.git
 3. Set your GitHub username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
 
 ```
+cd udemy-jest-and-rtl
 git config user.name "monello"
 git config user.email "louw.morne@gmail.com"
 ```
