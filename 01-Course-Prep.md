@@ -1,6 +1,6 @@
 # Setup
 
-## Go onto github.com and create a repo “new-project-name”
+## Go onto github.com and create a repo “udemy-jest-and-rtl”
 1. Add a nice description. This will automatically be added to your README (if you add it now, before hitting create repo)
 1. If it’s a course code-along, then note the course name, link to the course and the author
 1. Add some tags to the repo, what languages and concepts etc.  
@@ -15,6 +15,7 @@
     1. This can be done after cloning as it doesn't get cloned with, but while you are in prep-mode just get the basic in place for now
     1. Home Page - created automatically when you create the first page, even if you rename that page
     1. 01 Course Prep page
+        * copy the contents of this page and adapt the course name where applicable
     1. 02 Course Notes - copy the intro and table structure from this repo as a start
     1. Useful Resources
 
